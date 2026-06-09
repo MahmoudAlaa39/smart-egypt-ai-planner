@@ -1,0 +1,20 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Ngrok downloads and executables
+ngrok.tgz
+ngrok
+
+# Evaluation output images
+*.png
+
+# Ignore dataset modifications if you don't want to push local data changes
+# (Remove the # below if you want to ignore CSVs entirely)
+# *.csv

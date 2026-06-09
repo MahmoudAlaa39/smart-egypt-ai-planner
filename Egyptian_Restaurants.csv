@@ -1,0 +1,1017 @@
+Restaurant ID,Restaurant Name,Category,City,Area,Longitude,Latitude,Image,Min Price,Max Price
+1,30 North,Cafe,Alexandria,Gleem,29.901193,31.186937,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+2,Indira,Asian Cuisine,Alexandria,Montaza,29.920624,31.206004,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+3,Paul,Bakery,Alexandria,Sidi Gaber,29.9064,31.189993,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+4,Tabla Luna,Latin American,Alexandria,Gleem,29.914564,31.181569,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+5,Mori Sushi,Asian Cuisine,Alexandria,Stanley,29.906512,31.196692,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+6,Caracas,Lebanese,Alexandria,Smouha,29.899615,31.202856,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+7,Cilantro,Cafe,Alexandria,Sidi Gaber,29.925982,31.194523,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+8,Paul,Bakery,Alexandria,Smouha,29.938694,31.193896,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+9,Maison Thomas,Italian,Alexandria,Stanley,29.920036,31.19827,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+10,Costa Coffee,Cafe,Alexandria,Sidi Gaber,29.902828,31.190619,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+11,Abou Haidar,Sandwiches,Alexandria,Smouha,29.902477,31.181833,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+12,Tamara,Lebanese,Alexandria,Gleem,29.922988,31.201059,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+13,The Lemon Tree,Mediterranean,Alexandria,Smouha,29.902304,31.198907,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+14,Indira,Asian Cuisine,Alexandria,Sidi Gaber,29.900229,31.193295,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+15,Cilantro,Cafe,Alexandria,Sidi Gaber,29.902939,31.191731,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+16,Spectra,Casual Dining,Alexandria,Gleem,29.919394,31.219172,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+17,Fuddruckers,Burgers,Alexandria,Sidi Gaber,29.908669,31.205421,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+18,Chicken Fil-A,Fried Chicken,Alexandria,Montaza,29.938252,31.217141,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+19,Makani,Grill,Alexandria,Sidi Gaber,29.918651,31.18915,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+20,Maison Thomas,Italian,Alexandria,Smouha,29.923704,31.197543,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+21,Paul,Bakery,Alexandria,Gleem,29.923633,31.193364,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+22,Spectra,Casual Dining,Alexandria,Stanley,29.928769,31.186072,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+23,El Doksh,Seafood,Alexandria,Stanley,29.908066,31.18312,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+24,Paul,Bakery,Alexandria,Sidi Gaber,29.925294,31.190319,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+25,Le Pacha 1901,Fine Dining,Alexandria,Stanley,29.911782,31.215281,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+26,Buffalo Burger,Burgers,Alexandria,Montaza,29.928613,31.190286,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+27,Lucille’s,American Diner,Alexandria,Smouha,29.921642,31.217081,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+28,Abou Haidar,Sandwiches,Alexandria,Sidi Gaber,29.917435,31.182461,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+29,Cilantro,Cafe,Alexandria,Smouha,29.916099,31.201592,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+30,Spectra,Casual Dining,Alexandria,Gleem,29.92027,31.210682,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+31,Le Pacha 1901,Fine Dining,Alexandria,Gleem,29.912763,31.206817,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+32,El Doksh,Seafood,Alexandria,Stanley,29.93069,31.199336,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+33,Buffalo Burger,Burgers,Alexandria,Sidi Gaber,29.937571,31.184217,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+34,Crave,International,Alexandria,Smouha,29.90812,31.200566,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+35,Koshary El Tahrir,Koshary,Alexandria,Stanley,29.902394,31.220097,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+36,Tamara,Lebanese,Alexandria,Smouha,29.924985,31.19237,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+37,Crave,International,Alexandria,Montaza,29.900776,31.19004,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+38,Butcher's Burger,Burgers,Alexandria,Smouha,29.909416,31.200404,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+39,Cilantro,Cafe,Alexandria,Smouha,29.915939,31.190508,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+40,Costa Coffee,Cafe,Alexandria,Stanley,29.92876,31.187403,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+41,The Lemon Tree,Mediterranean,Alexandria,Gleem,29.905778,31.188181,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+42,Peking,Asian Cuisine,Alexandria,Smouha,29.915883,31.188248,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+43,Costa Coffee,Cafe,Alexandria,Stanley,29.934814,31.191519,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+44,Peking,Asian Cuisine,Alexandria,Stanley,29.901361,31.195511,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+45,Chicken Fil-A,Fried Chicken,Alexandria,Montaza,29.920948,31.20386,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+46,The Lemon Tree,Mediterranean,Alexandria,Smouha,29.913117,31.208714,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+47,Lucille’s,American Diner,Alexandria,Stanley,29.911587,31.204543,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+48,Starbucks,Cafe,Alexandria,Sidi Gaber,29.92656,31.185085,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+49,Maison Thomas,Italian,Alexandria,Montaza,29.911613,31.195815,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+50,Maison Thomas,Italian,Alexandria,Montaza,29.929416,31.207423,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+51,Caracas,Lebanese,Alexandria,Gleem,29.92871,31.193937,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+52,Costa Coffee,Cafe,Alexandria,Sidi Gaber,29.918608,31.216664,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+53,Buffalo Burger,Burgers,Alexandria,Smouha,29.938521,31.195985,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+54,TBS,Bakery,Alexandria,Sidi Gaber,29.934206,31.181743,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+55,Starbucks,Cafe,Alexandria,Stanley,29.916523,31.187917,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+56,Paul,Bakery,Alexandria,Smouha,29.900852,31.216647,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+57,Peking,Asian Cuisine,Alexandria,Gleem,29.914183,31.199586,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+58,Gaby’s,European,Alexandria,Sidi Gaber,29.906771,31.212156,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+59,Costa Coffee,Cafe,Alexandria,Gleem,29.919008,31.186884,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+60,Sizzler,Steakhouse,Alexandria,Stanley,29.907641,31.212362,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+61,Koshary El Tahrir,Koshary,Alexandria,Gleem,29.932707,31.195983,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+62,Koshary El Tahrir,Koshary,Alexandria,Stanley,29.900907,31.198121,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+63,Abou Haidar,Sandwiches,Alexandria,Montaza,29.9081,31.182993,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+64,Mori Sushi,Asian Cuisine,Alexandria,Montaza,29.899629,31.219197,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+65,Qahwa,Cafe,Alexandria,Stanley,29.912242,31.205621,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+66,Buffalo Burger,Burgers,Alexandria,Montaza,29.900536,31.185898,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+67,Zooba,Egyptian Street Food,Alexandria,Smouha,29.910469,31.217262,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+68,Chicken Fil-A,Fried Chicken,Alexandria,Smouha,29.92275,31.212951,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+69,The Lemon Tree,Mediterranean,Alexandria,Smouha,29.901244,31.183098,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+70,Chicken Fil-A,Fried Chicken,Alexandria,Sidi Gaber,29.902959,31.20669,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+71,Sizzler,Steakhouse,Alexandria,Sidi Gaber,29.906361,31.193255,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+72,Maison Thomas,Italian,Alexandria,Smouha,29.933117,31.217677,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+73,Seoudi,Casual Dining,Alexandria,Stanley,29.911688,31.206045,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+74,Abou Haidar,Sandwiches,Alexandria,Gleem,29.92017,31.20165,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+75,Qahwa,Cafe,Alexandria,Sidi Gaber,29.908176,31.204159,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+76,Beano's,Cafe,Alexandria,Montaza,29.913386,31.19115,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+77,The Smokery,Fine Dining,Alexandria,Smouha,29.916483,31.192763,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+78,Mori Sushi,Asian Cuisine,Alexandria,Smouha,29.932563,31.198495,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+79,Buffalo Burger,Burgers,Alexandria,Montaza,29.930027,31.190597,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+80,Wel3a,Grill,Alexandria,Montaza,29.910008,31.186322,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+81,Koshary Hend,Koshary,Alexandria,Stanley,29.918839,31.183249,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+82,Sizzler,Steakhouse,Alexandria,Montaza,29.902456,31.2157,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+83,Gad,Egyptian Cuisine,Alexandria,Sidi Gaber,29.900228,31.212194,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+84,The Smokery,Fine Dining,Alexandria,Gleem,29.92397,31.180867,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+85,Gad,Egyptian Cuisine,Alexandria,Gleem,29.922898,31.185284,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+86,Le Pacha 1901,Fine Dining,Alexandria,Smouha,29.90682,31.204029,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+87,Crave,International,Alexandria,Stanley,29.899155,31.180429,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+88,El Menoufy,Grill,Alexandria,Gleem,29.910891,31.217315,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+89,Butcher's Burger,Burgers,Alexandria,Smouha,29.938273,31.219483,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+90,Lucille’s,American Diner,Alexandria,Stanley,29.913946,31.194577,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+91,Zooba,Egyptian Street Food,Alexandria,Smouha,29.923623,31.213035,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+92,Qahwa,Cafe,Alexandria,Smouha,29.932558,31.218699,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+93,Costa Coffee,Cafe,Alexandria,Smouha,29.929802,31.205086,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+94,Mo Bistro,Steakhouse,Alexandria,Montaza,29.908741,31.182289,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+95,Makani,Grill,Alexandria,Stanley,29.904105,31.206555,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+96,Maison Thomas,Italian,Alexandria,Montaza,29.899814,31.206855,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+97,Gaby’s,European,Alexandria,Stanley,29.908739,31.181304,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+98,Maison de Curry,Indian,Alexandria,Stanley,29.927131,31.217751,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+99,Indira,Asian Cuisine,Alexandria,Gleem,29.899702,31.199721,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+100,Mo Bistro,Steakhouse,Alexandria,Stanley,29.930091,31.20747,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+101,Abou Haidar,Sandwiches,Alexandria,Montaza,29.913166,31.195931,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+102,Indira,Asian Cuisine,Alexandria,Stanley,29.934159,31.212857,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+103,El Doksh,Seafood,Alexandria,Sidi Gaber,29.924612,31.217548,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+104,Pier 88,Seafood,Alexandria,Stanley,29.903251,31.19462,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+105,Fuddruckers,Burgers,Alexandria,Smouha,29.908226,31.212467,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+106,Shawarma El Reem,Shawarma,Alexandria,Gleem,29.903266,31.217725,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+107,Fish Market,Seafood,Alexandria,Sidi Gaber,29.908991,31.1807,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+108,Starbucks,Cafe,Alexandria,Gleem,29.90609,31.20517,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+109,Tamara,Lebanese,Alexandria,Sidi Gaber,29.907117,31.189543,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+110,Spectra,Casual Dining,Alexandria,Stanley,29.911299,31.180479,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+111,Gaby’s,European,Alexandria,Smouha,29.92545,31.182458,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+112,Paul,Bakery,Alexandria,Montaza,29.917166,31.192189,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+113,Koshary El Tahrir,Koshary,Alexandria,Sidi Gaber,29.927036,31.217565,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+114,Seoudi,Casual Dining,Alexandria,Montaza,29.914079,31.213484,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+115,Gad,Egyptian Cuisine,Alexandria,Smouha,29.90955,31.211197,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+116,The Smokery,Fine Dining,Alexandria,Gleem,29.923867,31.219889,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+117,El Menoufy,Grill,Alexandria,Stanley,29.905208,31.18434,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+118,Beano's,Cafe,Alexandria,Montaza,29.935019,31.188026,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+119,Abou Haidar,Sandwiches,Alexandria,Montaza,29.90814,31.20525,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+120,Cilantro,Cafe,Alexandria,Montaza,29.924236,31.198239,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+121,Starbucks,Cafe,Alexandria,Montaza,29.90031,31.201693,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+122,Peking,Asian Cuisine,Alexandria,Montaza,29.935328,31.181083,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+123,Gad,Egyptian Cuisine,Alexandria,Smouha,29.900928,31.190585,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+124,Cilantro,Cafe,Alexandria,Smouha,29.924059,31.183875,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+125,The Smokery,Fine Dining,Alexandria,Montaza,29.933854,31.195429,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+126,Kazouza,Egyptian Street Food,Alexandria,Montaza,29.911581,31.203287,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+127,Chicken Fil-A,Fried Chicken,Alexandria,Smouha,29.92753,31.200955,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+128,Zooba,Egyptian Street Food,Alexandria,Montaza,29.93003,31.215684,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+129,30 North,Cafe,Alexandria,Smouha,29.927055,31.182141,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+130,Buffalo Burger,Burgers,Alexandria,Montaza,29.924866,31.209384,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+131,Beano's,Cafe,Alexandria,Stanley,29.917692,31.198903,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+132,Sizzler,Steakhouse,Alexandria,Stanley,29.905473,31.207095,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+133,Starbucks,Cafe,Alexandria,Stanley,29.917889,31.216485,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+134,TBS,Bakery,Alexandria,Montaza,29.934054,31.186012,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+135,Paul,Bakery,Alexandria,Sidi Gaber,29.928376,31.217395,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+136,Costa Coffee,Cafe,Alexandria,Smouha,29.938163,31.188688,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+137,Hawawshi El Refaay,Grill,Alexandria,Stanley,29.915358,31.185995,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+138,Seoudi,Casual Dining,Alexandria,Stanley,29.907981,31.186885,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+139,Maison Thomas,Italian,Alexandria,Gleem,29.911944,31.192413,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+140,Kazouza,Egyptian Street Food,Alexandria,Smouha,29.913411,31.210083,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+141,The Lemon Tree,Mediterranean,Alexandria,Gleem,29.91533,31.204186,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+142,Maison de Curry,Indian,Alexandria,Smouha,29.905056,31.180144,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+143,Butcher's Burger,Burgers,Alexandria,Sidi Gaber,29.914732,31.208801,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+144,Lucille’s,American Diner,Alexandria,Gleem,29.900499,31.183284,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+145,Lucille’s,American Diner,Alexandria,Montaza,29.911128,31.182546,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+146,Indira,Asian Cuisine,Alexandria,Sidi Gaber,29.905508,31.213363,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+147,Arabiata,Egyptian Cuisine,Alexandria,Stanley,29.923702,31.21961,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+148,Makani,Grill,Alexandria,Smouha,29.927712,31.183908,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+149,Fish Market,Seafood,Alexandria,Gleem,29.927485,31.210247,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+150,TBS,Bakery,Alexandria,Stanley,29.928676,31.193553,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+151,Crave,International,Alexandria,Sidi Gaber,29.928505,31.209969,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+152,Makani,Grill,Alexandria,Stanley,29.916559,31.202351,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+153,TBS,Bakery,Alexandria,Stanley,29.923598,31.209697,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+154,Fish Market,Seafood,Alexandria,Smouha,29.901923,31.217341,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+155,Cilantro,Cafe,Alexandria,Stanley,29.907623,31.181816,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+156,Le Pacha 1901,Fine Dining,Alexandria,Gleem,29.920807,31.197421,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+157,Maison Thomas,Italian,Alexandria,Smouha,29.937703,31.181574,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+158,Hawawshi El Refaay,Grill,Alexandria,Smouha,29.92023,31.217075,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+159,The Lemon Tree,Mediterranean,Alexandria,Gleem,29.906175,31.199868,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+160,Seoudi,Casual Dining,Alexandria,Stanley,29.925747,31.194533,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+161,Tabla Luna,Latin American,Alexandria,Gleem,29.924384,31.211718,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+162,Gad,Egyptian Cuisine,Alexandria,Smouha,29.922236,31.197186,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+163,Peking,Asian Cuisine,Alexandria,Montaza,29.905371,31.214956,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+164,Butcher's Burger,Burgers,Alexandria,Sidi Gaber,29.921446,31.199784,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+165,Makani,Grill,Alexandria,Sidi Gaber,29.900505,31.199305,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+166,Le Pacha 1901,Fine Dining,Alexandria,Smouha,29.937633,31.204172,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+167,Zooba,Egyptian Street Food,Alexandria,Montaza,29.931554,31.201272,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+168,Sizzler,Steakhouse,Alexandria,Montaza,29.913283,31.184262,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+169,Kazouza,Egyptian Street Food,Alexandria,Montaza,29.926365,31.182278,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+170,Makani,Grill,Alexandria,Smouha,29.926825,31.217159,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+171,Koshary Hend,Koshary,Alexandria,Stanley,29.934675,31.181828,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+172,Fish Market,Seafood,Alexandria,Montaza,29.921367,31.208384,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+173,El Dahan,Egyptian Cuisine,Alexandria,Sidi Gaber,29.930367,31.189296,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+174,TBS,Bakery,Alexandria,Sidi Gaber,29.932432,31.201069,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+175,30 North,Cafe,Alexandria,Sidi Gaber,29.933424,31.219015,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+176,Fuddruckers,Burgers,Alexandria,Smouha,29.91181,31.191684,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+177,Paul,Bakery,Alexandria,Gleem,29.922155,31.196599,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+178,Beano's,Cafe,Alexandria,Sidi Gaber,29.934144,31.206179,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+179,Mo Bistro,Steakhouse,Alexandria,Sidi Gaber,29.935728,31.19552,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+180,Chicken Fil-A,Fried Chicken,Alexandria,Stanley,29.918914,31.212793,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+181,Peking,Asian Cuisine,Alexandria,Gleem,29.928013,31.192749,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+182,Hawawshi El Refaay,Grill,Alexandria,Smouha,29.918717,31.2181,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+183,Makani,Grill,Alexandria,Stanley,29.925849,31.200942,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+184,El Doksh,Seafood,Alexandria,Sidi Gaber,29.926391,31.189705,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+185,Abou Haidar,Sandwiches,Alexandria,Stanley,29.937035,31.197197,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+186,The Lemon Tree,Mediterranean,Alexandria,Smouha,29.909358,31.190713,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+187,Abou Haidar,Sandwiches,Alexandria,Smouha,29.903061,31.186521,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+188,Tamara,Lebanese,Alexandria,Montaza,29.910201,31.202758,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+189,Makani,Grill,Alexandria,Smouha,29.898847,31.186861,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+190,Paul,Bakery,Alexandria,Sidi Gaber,29.933818,31.18814,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+191,Koshary Hend,Koshary,Alexandria,Gleem,29.89912,31.211901,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+192,Buffalo Burger,Burgers,Alexandria,Gleem,29.923872,31.194055,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+193,El Doksh,Seafood,Alexandria,Smouha,29.930809,31.200824,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+194,Makani,Grill,Alexandria,Sidi Gaber,29.917698,31.190146,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+195,Zooba,Egyptian Street Food,Alexandria,Gleem,29.929966,31.188669,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+196,Costa Coffee,Cafe,Alexandria,Gleem,29.907054,31.199899,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+197,Shawarma El Reem,Shawarma,Alexandria,Gleem,29.907113,31.188834,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+198,Gringo's,Mexican,Alexandria,Sidi Gaber,29.935281,31.202875,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+199,Abou Haidar,Sandwiches,Alexandria,Gleem,29.924683,31.211317,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+200,Mori Sushi,Asian Cuisine,Alexandria,Gleem,29.927362,31.211962,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+201,30 North,Cafe,Alexandria,Gleem,29.903337,31.218165,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+202,Cilantro,Cafe,Alexandria,Smouha,29.914147,31.198179,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+203,Shawarma El Reem,Shawarma,Alexandria,Stanley,29.90531,31.207089,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+204,Gaby’s,European,Alexandria,Gleem,29.918349,31.190964,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+205,Gaby’s,European,Alexandria,Sidi Gaber,29.918765,31.189877,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+206,Tabla Luna,Latin American,Alexandria,Montaza,29.928943,31.209631,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+207,Buffalo Burger,Burgers,Alexandria,Stanley,29.911662,31.18481,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+208,Qahwa,Cafe,Alexandria,Montaza,29.928933,31.197823,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+209,Buffalo Burger,Burgers,Alexandria,Smouha,29.912448,31.191419,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+210,Spectra,Casual Dining,Alexandria,Montaza,29.900402,31.219372,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+211,Abou Haidar,Sandwiches,Alexandria,Gleem,29.923027,31.219559,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+212,Maison de Curry,Indian,Alexandria,Montaza,29.932767,31.208056,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+213,Peking,Asian Cuisine,Alexandria,Stanley,29.935127,31.21994,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+214,Koshary El Tahrir,Koshary,Alexandria,Montaza,29.920102,31.191278,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+215,Gourmet Lounge,Asian Cuisine,Assuit,Al Walideyah Al Westaneyah,31.1760178,27.19742746,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gourmet Lounge.jpg,44,460
+216,Alegria,Casual Dining,Assuit,Al Ibrahimeya,31.17030097,27.19239487,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Alegria.jpg,45,3080
+217,Nubian Dreams,Nubian Cuisine,Aswan,Elephantine Island,32.89062771,24.08943964,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Nubian Dreams.png,82,1850
+218,King Jamaica,Nubian Cuisine,Aswan,Elephantine Island,32.89097746,24.08945743,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/King Jamaica.png,25,495
+219,Cavello,Italian Food,Beni Suef,Nile Corniche,31.11377656,29.07156618,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cavello.jpg,25,460
+220,Bolivar,Egyptian Cuisine,Beni Suef,Nile Corniche,31.1099318,29.06807893,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bolivar.jpg,44,2199
+221,Seoudi,Casual Dining,Cairo,Nasr City,31.245766,30.041615,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+222,Spectra,Casual Dining,Cairo,Zamalek,31.220995,30.060105,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+223,Lucille’s,American Diner,Cairo,Downtown,31.217591,30.06232,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+224,Hawawshi El Refaay,Grill,Cairo,Nasr City,31.239187,30.057989,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+225,El Doksh,Seafood,Cairo,Zamalek,31.217268,30.047099,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+226,The Smokery,Fine Dining,Cairo,Zamalek,31.225987,30.024747,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+227,Butcher's Burger,Burgers,Cairo,Zamalek,31.223389,30.047763,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+228,Costa Coffee,Cafe,Cairo,Heliopolis,31.255697,30.060346,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+229,Butcher's Burger,Burgers,Cairo,Downtown,31.239342,30.047977,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+230,Le Pacha 1901,Fine Dining,Cairo,Maadi,31.226449,30.039084,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+231,Chicken Fil-A,Fried Chicken,Cairo,Nasr City,31.218429,30.060781,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+232,Shawarma El Reem,Shawarma,Cairo,Downtown,31.24788,30.037568,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+233,The Smokery,Fine Dining,Cairo,Maadi,31.245194,30.031335,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+234,Maison Thomas,Italian,Cairo,Nasr City,31.222198,30.052812,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+235,Fuddruckers,Burgers,Cairo,Downtown,31.225997,30.032083,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+236,El Dahan,Egyptian Cuisine,Cairo,Zamalek,31.238305,30.063634,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+237,El Doksh,Seafood,Cairo,Nasr City,31.233596,30.050267,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+238,Makani,Grill,Cairo,Downtown,31.220747,30.05842,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+239,Beano's,Cafe,Cairo,Heliopolis,31.220947,30.040577,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+240,Koshary El Tahrir,Koshary,Cairo,Downtown,31.218437,30.031747,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+241,Qahwa,Cafe,Cairo,Zamalek,31.250069,30.037305,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+242,Gad,Egyptian Cuisine,Cairo,Downtown,31.224385,30.041198,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+243,TBS,Bakery,Cairo,Maadi,31.253418,30.043621,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+244,Le Pacha 1901,Fine Dining,Cairo,Maadi,31.218073,30.060743,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+245,Tamara,Lebanese,Cairo,Zamalek,31.234864,30.054474,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+246,Chicken Fil-A,Fried Chicken,Cairo,Downtown,31.230242,30.041433,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+247,Gaby’s,European,Cairo,Heliopolis,31.222823,30.037464,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+248,Mo Bistro,Steakhouse,Cairo,Zamalek,31.240669,30.027838,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+249,Spectra,Casual Dining,Cairo,Heliopolis,31.22701,30.043995,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+250,Paul,Bakery,Cairo,Zamalek,31.227134,30.05987,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+251,TBS,Bakery,Cairo,Maadi,31.247127,30.049578,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+252,Makani,Grill,Cairo,Maadi,31.254879,30.026647,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+253,Tabla Luna,Latin American,Cairo,Zamalek,31.248681,30.063144,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+254,El Dahan,Egyptian Cuisine,Cairo,Heliopolis,31.236798,30.055785,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+255,El Doksh,Seafood,Cairo,Zamalek,31.253829,30.046959,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+256,Makani,Grill,Cairo,Nasr City,31.249265,30.047784,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+257,30 North,Cafe,Cairo,Maadi,31.243941,30.027804,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+258,Hawawshi El Refaay,Grill,Cairo,Zamalek,31.251662,30.038643,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+259,Starbucks,Cafe,Cairo,Zamalek,31.227592,30.047515,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+260,Koshary Hend,Koshary,Cairo,Nasr City,31.238144,30.033481,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+261,Hawawshi El Refaay,Grill,Cairo,Downtown,31.243387,30.047517,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+262,Fish Market,Seafood,Cairo,Heliopolis,31.247259,30.039477,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+263,Sizzler,Steakhouse,Cairo,Heliopolis,31.250666,30.047362,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+264,Arabiata,Egyptian Cuisine,Cairo,Maadi,31.229356,30.036387,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+265,Zooba,Egyptian Street Food,Cairo,Nasr City,31.218411,30.052578,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+266,Paul,Bakery,Cairo,Zamalek,31.227137,30.041451,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+267,Chicken Fil-A,Fried Chicken,Cairo,Nasr City,31.234469,30.049631,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+268,Indira,Asian Cuisine,Cairo,Nasr City,31.246735,30.024765,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+269,Gad,Egyptian Cuisine,Cairo,Maadi,31.223084,30.056096,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+270,Arabiata,Egyptian Cuisine,Cairo,Heliopolis,31.219936,30.059667,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+271,Koshary Hend,Koshary,Cairo,Downtown,31.219521,30.024744,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+272,Koshary Hend,Koshary,Cairo,Downtown,31.230609,30.059997,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+273,Pier 88,Seafood,Cairo,Downtown,31.231772,30.059005,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+274,Chicken Fil-A,Fried Chicken,Cairo,Nasr City,31.23261,30.042087,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+275,Makani,Grill,Cairo,Nasr City,31.250549,30.03306,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+276,30 North,Cafe,Cairo,Zamalek,31.222674,30.037801,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+277,Chicken Fil-A,Fried Chicken,Cairo,Nasr City,31.223998,30.055853,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+278,Starbucks,Cafe,Cairo,Maadi,31.228444,30.028901,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+279,Maison de Curry,Indian,Cairo,Nasr City,31.240579,30.039135,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+280,Shawarma El Reem,Shawarma,Cairo,Maadi,31.232141,30.030358,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+281,Koshary El Tahrir,Koshary,Cairo,Zamalek,31.228515,30.030899,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+282,Seoudi,Casual Dining,Cairo,Heliopolis,31.222633,30.046685,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+283,Koshary Hend,Koshary,Cairo,Maadi,31.241696,30.045678,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+284,Tamara,Lebanese,Cairo,Downtown,31.253341,30.047523,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+285,The Lemon Tree,Mediterranean,Cairo,Maadi,31.226725,30.033213,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+286,Mo Bistro,Steakhouse,Cairo,Zamalek,31.225819,30.031919,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+287,Chicken Fil-A,Fried Chicken,Cairo,Heliopolis,31.224245,30.06194,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+288,Maison Thomas,Italian,Cairo,Nasr City,31.242034,30.041659,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+289,Maison Thomas,Italian,Cairo,Downtown,31.255416,30.063772,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+290,Koshary El Tahrir,Koshary,Cairo,Zamalek,31.245469,30.038218,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+291,Cilantro,Cafe,Cairo,Zamalek,31.249983,30.062053,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+292,Buffalo Burger,Burgers,Cairo,Zamalek,31.255076,30.044873,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+293,Bazooka,Burgers,Cairo,Nasr City,31.239193,30.036448,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+294,Caracas,Lebanese,Cairo,Nasr City,31.237546,30.052748,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+295,Cilantro,Cafe,Cairo,Nasr City,31.232067,30.055228,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+296,Gad,Egyptian Cuisine,Cairo,Heliopolis,31.247731,30.055421,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+297,Tamara,Lebanese,Cairo,Nasr City,31.228386,30.051563,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+298,Qahwa,Cafe,Cairo,Maadi,31.255152,30.058623,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+299,Abou Haidar,Sandwiches,Cairo,Maadi,31.217827,30.04419,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+300,Maison Thomas,Italian,Cairo,Downtown,31.249134,30.050602,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+301,Lucille’s,American Diner,Cairo,Maadi,31.22276,30.062209,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+302,Abou Haidar,Sandwiches,Cairo,Zamalek,31.243384,30.054349,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+303,Sizzler,Steakhouse,Cairo,Zamalek,31.250399,30.028031,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+304,Makani,Grill,Cairo,Zamalek,31.22471,30.031772,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+305,Makani,Grill,Cairo,Downtown,31.236344,30.037474,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+306,El Menoufy,Grill,Cairo,Downtown,31.231803,30.03674,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+307,Qahwa,Cafe,Cairo,Heliopolis,31.250796,30.055497,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+308,The Lemon Tree,Mediterranean,Cairo,Nasr City,31.245004,30.046436,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+309,Indira,Asian Cuisine,Cairo,Heliopolis,31.218548,30.047067,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+310,Sizzler,Steakhouse,Cairo,Downtown,31.248451,30.025819,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+311,Koshary Hend,Koshary,Cairo,Heliopolis,31.241085,30.051771,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+312,Cilantro,Cafe,Cairo,Zamalek,31.24085,30.063325,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+313,Lucille’s,American Diner,Cairo,Heliopolis,31.233622,30.057408,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+314,El Doksh,Seafood,Cairo,Maadi,31.250633,30.024752,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+315,Koshary El Tahrir,Koshary,Cairo,Nasr City,31.251504,30.025051,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+316,Shawarma El Reem,Shawarma,Cairo,Nasr City,31.25546,30.063831,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+317,Tamara,Lebanese,Cairo,Maadi,31.254404,30.049251,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+318,Koshary El Tahrir,Koshary,Cairo,Maadi,31.252648,30.044637,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+319,Sizzler,Steakhouse,Cairo,Heliopolis,31.235586,30.044126,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+320,Lucille’s,American Diner,Cairo,Maadi,31.244795,30.052444,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+321,Fuddruckers,Burgers,Cairo,Nasr City,31.245244,30.033565,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+322,Starbucks,Cafe,Cairo,Nasr City,31.237947,30.048551,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+323,Gaby’s,European,Cairo,Zamalek,31.238526,30.060517,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+324,Mori Sushi,Asian Cuisine,Cairo,Maadi,31.2441,30.055866,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+325,Maison de Curry,Indian,Cairo,Downtown,31.220075,30.048998,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+326,Tabla Luna,Latin American,Cairo,Zamalek,31.250893,30.026719,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+327,Koshary El Tahrir,Koshary,Cairo,Nasr City,31.244236,30.060907,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+328,Koshary El Tahrir,Koshary,Cairo,Nasr City,31.222298,30.037638,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+329,El Doksh,Seafood,Cairo,Heliopolis,31.249438,30.062259,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+330,Sizzler,Steakhouse,Cairo,Nasr City,31.251787,30.048041,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+331,Gad,Egyptian Cuisine,Cairo,Maadi,31.218384,30.064074,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+332,Maison Thomas,Italian,Cairo,Zamalek,31.249687,30.052251,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+333,Wel3a,Grill,Cairo,Downtown,31.255535,30.026332,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+334,Pier 88,Seafood,Cairo,Downtown,31.238702,30.04116,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+335,Shawarma El Reem,Shawarma,Cairo,Maadi,31.243043,30.058556,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+336,Sizzler,Steakhouse,Cairo,Heliopolis,31.245752,30.030813,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+337,Peking,Asian Cuisine,Cairo,Downtown,31.224732,30.045526,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+338,TBS,Bakery,Cairo,Zamalek,31.221414,30.041118,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+339,Makani,Grill,Cairo,Downtown,31.242394,30.051415,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+340,The Smokery,Fine Dining,Cairo,Heliopolis,31.244546,30.031654,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+341,Gaby’s,European,Cairo,Zamalek,31.248473,30.027302,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+342,El Menoufy,Grill,Cairo,Heliopolis,31.220987,30.047729,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+343,Shawarma El Reem,Shawarma,Cairo,Maadi,31.254968,30.035174,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+344,Costa Coffee,Cafe,Cairo,Zamalek,31.241298,30.055808,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+345,Lucille’s,American Diner,Cairo,Heliopolis,31.239035,30.046783,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+346,Tamara,Lebanese,Cairo,Zamalek,31.240049,30.037451,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+347,Lucille’s,American Diner,Cairo,Downtown,31.23864,30.046482,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+348,Kazouza,Egyptian Street Food,Cairo,Nasr City,31.235176,30.026964,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+349,Chicken Fil-A,Fried Chicken,Cairo,Nasr City,31.219642,30.033662,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+350,Mori Sushi,Asian Cuisine,Cairo,Zamalek,31.239958,30.025397,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+351,Chicken Fil-A,Fried Chicken,Cairo,Zamalek,31.234932,30.04291,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+352,Shawarma El Reem,Shawarma,Cairo,Nasr City,31.23474,30.054821,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+353,Chicken Fil-A,Fried Chicken,Cairo,Zamalek,31.216639,30.036275,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+354,El Doksh,Seafood,Cairo,Heliopolis,31.247293,30.046355,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+355,Butcher's Burger,Burgers,Cairo,Heliopolis,31.227358,30.059995,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+356,Mo Bistro,Steakhouse,Cairo,Maadi,31.253857,30.025374,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+357,Mori Sushi,Asian Cuisine,Cairo,Heliopolis,31.24391,30.033414,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+358,Fish Market,Seafood,Cairo,Downtown,31.239302,30.035531,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+359,Arabiata,Egyptian Cuisine,Cairo,Heliopolis,31.237701,30.047285,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+360,Beano's,Cafe,Cairo,Downtown,31.233049,30.030973,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+361,Cilantro,Cafe,Cairo,Zamalek,31.242513,30.059476,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+362,El Menoufy,Grill,Cairo,Heliopolis,31.254826,30.0574,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+363,Mo Bistro,Steakhouse,Cairo,Maadi,31.226453,30.059219,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+364,Gringo's,Mexican,Cairo,Downtown,31.223765,30.063002,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+365,Mori Sushi,Asian Cuisine,Cairo,Downtown,31.233018,30.062409,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+366,Arabiata,Egyptian Cuisine,Cairo,Heliopolis,31.233237,30.031088,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+367,El Menoufy,Grill,Cairo,Maadi,31.244573,30.045191,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+368,Kazouza,Egyptian Street Food,Cairo,Zamalek,31.234333,30.061798,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+369,Mo Bistro,Steakhouse,Cairo,Maadi,31.22558,30.029352,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+370,Paul,Bakery,Cairo,Heliopolis,31.242679,30.052604,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+371,Fuddruckers,Burgers,Cairo,Downtown,31.24066,30.051671,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+372,Seoudi,Casual Dining,Cairo,Heliopolis,31.225752,30.047358,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+373,Paul,Bakery,Cairo,Zamalek,31.232714,30.026991,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+374,Indira,Asian Cuisine,Cairo,Downtown,31.24702,30.060789,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+375,Chicken Fil-A,Fried Chicken,Cairo,Maadi,31.252293,30.026405,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+376,Pier 88,Seafood,Cairo,Nasr City,31.229286,30.037788,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+377,Seoudi,Casual Dining,Cairo,Maadi,31.229986,30.030447,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+378,Qahwa,Cafe,Cairo,Maadi,31.251924,30.034207,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+379,Mo Bistro,Steakhouse,Cairo,Downtown,31.222649,30.025308,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+380,Sizzler,Steakhouse,Cairo,Nasr City,31.251114,30.026294,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+381,Zooba,Egyptian Street Food,Cairo,Heliopolis,31.238319,30.031413,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+382,Fuddruckers,Burgers,Cairo,Zamalek,31.220837,30.044145,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+383,Sizzler,Steakhouse,Cairo,Downtown,31.229647,30.032006,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+384,The Smokery,Fine Dining,Cairo,Nasr City,31.241234,30.024872,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+385,Caracas,Lebanese,Cairo,Heliopolis,31.241904,30.044505,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+386,The Lemon Tree,Mediterranean,Cairo,Downtown,31.243897,30.038077,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+387,Fuddruckers,Burgers,Cairo,Downtown,31.232842,30.056563,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+388,Chicken Fil-A,Fried Chicken,Cairo,Downtown,31.224688,30.051579,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+389,Makani,Grill,Cairo,Heliopolis,31.23684,30.052391,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+390,El Doksh,Seafood,Cairo,Maadi,31.233762,30.043761,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+391,Beano's,Cafe,Cairo,Downtown,31.233676,30.034959,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+392,Maison Thomas,Italian,Cairo,Nasr City,31.218186,30.06136,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+393,Caracas,Lebanese,Cairo,Maadi,31.250091,30.037862,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+394,Gad,Egyptian Cuisine,Cairo,Zamalek,31.241175,30.03921,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+395,Tamara,Lebanese,Cairo,Downtown,31.233096,30.036382,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+396,Caracas,Lebanese,Cairo,Heliopolis,31.215892,30.031189,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+397,Mo Bistro,Steakhouse,Cairo,Heliopolis,31.253012,30.043373,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+398,El Dahan,Egyptian Cuisine,Cairo,Zamalek,31.248007,30.053537,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+399,Butcher's Burger,Burgers,Cairo,Heliopolis,31.235014,30.06101,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+400,Starbucks,Cafe,Cairo,Maadi,31.221849,30.044128,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+401,Costa Coffee,Cafe,Cairo,Zamalek,31.242469,30.043533,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+402,Bazooka,Burgers,Cairo,Zamalek,31.241822,30.027337,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+403,Caracas,Lebanese,Cairo,Nasr City,31.253154,30.038667,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+404,Zooba,Egyptian Street Food,Cairo,Maadi,31.21886,30.035121,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+405,Costa Coffee,Cafe,Cairo,Maadi,31.227367,30.047107,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+406,Wel3a,Grill,Cairo,Heliopolis,31.218451,30.049346,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+407,Indira,Asian Cuisine,Cairo,Maadi,31.231867,30.050966,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+408,Spectra,Casual Dining,Cairo,Nasr City,31.220681,30.049178,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+409,Bazooka,Burgers,Cairo,Nasr City,31.217697,30.024557,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+410,Koshary El Tahrir,Koshary,Cairo,Zamalek,31.252749,30.053236,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+411,Sizzler,Steakhouse,Cairo,Heliopolis,31.248095,30.062805,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+412,Mo Bistro,Steakhouse,Cairo,Downtown,31.232377,30.034033,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+413,Maison Thomas,Italian,Cairo,Nasr City,31.238657,30.0482,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+414,Seoudi,Casual Dining,Cairo,Heliopolis,31.246391,30.047735,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+415,Arabiata,Egyptian Cuisine,Cairo,Zamalek,31.220889,30.049586,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+416,Mo Bistro,Steakhouse,Cairo,Heliopolis,31.233387,30.029913,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+417,Maison de Curry,Indian,Cairo,Heliopolis,31.240446,30.026338,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+418,Arabiata,Egyptian Cuisine,Cairo,Downtown,31.228161,30.045418,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+419,Seoudi,Casual Dining,Giza,Sheikh Zayed,31.195115,30.019998,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+420,Shawarma El Reem,Shawarma,Giza,Mohandessin,31.2095,29.996844,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+421,Gaby’s,European,Giza,Haram,31.22262,30.019499,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+422,Crave,International,Giza,Sheikh Zayed,31.224628,30.0173,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+423,Peking,Asian Cuisine,Giza,Dokki,31.218508,30.031525,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+424,El Menoufy,Grill,Giza,Dokki,31.192868,30.013545,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+425,Shawarma El Reem,Shawarma,Giza,Haram,31.193746,29.999449,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+426,Starbucks,Cafe,Giza,Haram,31.194232,30.019763,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+427,Tabla Luna,Latin American,Giza,Sheikh Zayed,31.225791,30.01277,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+428,Zooba,Egyptian Street Food,Giza,6th of October,31.203846,30.027528,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+429,Maison de Curry,Indian,Giza,Mohandessin,31.222768,30.00584,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+430,Kazouza,Egyptian Street Food,Giza,Haram,31.221621,30.024833,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+431,TBS,Bakery,Giza,Mohandessin,31.188976,30.016702,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+432,Caracas,Lebanese,Giza,Haram,31.228219,30.014453,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+433,Arabiata,Egyptian Cuisine,Giza,Dokki,31.222565,30.003536,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+434,El Menoufy,Grill,Giza,Dokki,31.221448,29.999984,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+435,30 North,Cafe,Giza,Mohandessin,31.224706,29.996768,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+436,Paul,Bakery,Giza,Haram,31.193447,30.000951,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+437,Indira,Asian Cuisine,Giza,6th of October,31.213128,30.007118,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+438,Starbucks,Cafe,Giza,Mohandessin,31.208552,30.015253,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+439,Crave,International,Giza,Haram,31.204752,30.014058,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+440,Shawarma El Reem,Shawarma,Giza,Haram,31.214749,29.996303,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+441,Mo Bistro,Steakhouse,Giza,Dokki,31.211975,30.008475,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+442,Koshary Hend,Koshary,Giza,Dokki,31.205639,30.021493,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+443,Buffalo Burger,Burgers,Giza,6th of October,31.211398,30.007137,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+444,El Menoufy,Grill,Giza,Mohandessin,31.197674,30.000408,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+445,Le Pacha 1901,Fine Dining,Giza,Mohandessin,31.210971,30.023193,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+446,Wel3a,Grill,Giza,Mohandessin,31.201063,30.008045,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+447,Sizzler,Steakhouse,Giza,Dokki,31.213067,30.000802,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+448,Abou Haidar,Sandwiches,Giza,6th of October,31.212916,30.020156,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+449,Gringo's,Mexican,Giza,Mohandessin,31.20311,30.024848,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+450,Makani,Grill,Giza,Mohandessin,31.207079,30.008768,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+451,Peking,Asian Cuisine,Giza,Haram,31.214392,30.031946,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+452,Mori Sushi,Asian Cuisine,Giza,Mohandessin,31.208316,30.012396,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+453,Spectra,Casual Dining,Giza,Dokki,31.213338,30.02386,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+454,Mori Sushi,Asian Cuisine,Giza,Mohandessin,31.201775,30.028726,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+455,Costa Coffee,Cafe,Giza,Mohandessin,31.227236,30.031638,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+456,Crave,International,Giza,Sheikh Zayed,31.199645,30.003544,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+457,Kazouza,Egyptian Street Food,Giza,Sheikh Zayed,31.199196,30.020491,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+458,Mo Bistro,Steakhouse,Giza,Mohandessin,31.226738,30.016837,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+459,Le Pacha 1901,Fine Dining,Giza,Haram,31.228204,30.013688,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+460,Makani,Grill,Giza,Sheikh Zayed,31.189158,30.009747,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+461,El Dahan,Egyptian Cuisine,Giza,Mohandessin,31.200716,30.013043,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+462,El Menoufy,Grill,Giza,Sheikh Zayed,31.205149,30.006253,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+463,Beano's,Cafe,Giza,6th of October,31.207994,30.030105,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+464,Butcher's Burger,Burgers,Giza,Mohandessin,31.21992,30.001428,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+465,Butcher's Burger,Burgers,Giza,Haram,31.224287,30.02773,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+466,Peking,Asian Cuisine,Giza,Haram,31.218469,30.026137,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+467,Le Pacha 1901,Fine Dining,Giza,Sheikh Zayed,31.217924,29.999582,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+468,Tabla Luna,Latin American,Giza,Dokki,31.224261,30.032845,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+469,Le Pacha 1901,Fine Dining,Giza,Mohandessin,31.222472,30.03043,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+470,Seoudi,Casual Dining,Giza,Sheikh Zayed,31.211894,30.024897,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+471,Seoudi,Casual Dining,Giza,Sheikh Zayed,31.223306,30.003442,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+472,Lucille’s,American Diner,Giza,Mohandessin,31.228469,29.997325,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+473,El Menoufy,Grill,Giza,Haram,31.2093,30.008457,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+474,Koshary Hend,Koshary,Giza,Dokki,31.208879,29.995916,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+475,Mori Sushi,Asian Cuisine,Giza,Haram,31.208249,30.002025,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+476,TBS,Bakery,Giza,Sheikh Zayed,31.210461,30.0328,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+477,Koshary El Tahrir,Koshary,Giza,Haram,31.223631,30.03282,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+478,Paul,Bakery,Giza,Sheikh Zayed,31.204052,30.030439,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+479,Kazouza,Egyptian Street Food,Giza,Sheikh Zayed,31.189106,30.005866,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+480,Abou Haidar,Sandwiches,Giza,Mohandessin,31.206833,30.010167,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+481,Maison Thomas,Italian,Giza,6th of October,31.228797,30.020426,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+482,Chicken Fil-A,Fried Chicken,Giza,Mohandessin,31.191169,30.012303,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+483,Chicken Fil-A,Fried Chicken,Giza,Haram,31.196492,30.002701,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+484,Shawarma El Reem,Shawarma,Giza,Haram,31.194692,30.020471,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+485,Gaby’s,European,Giza,Haram,31.203528,30.023406,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+486,Makani,Grill,Giza,Dokki,31.21589,29.995558,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+487,Shawarma El Reem,Shawarma,Giza,Dokki,31.195151,30.005943,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+488,Lucille’s,American Diner,Giza,Mohandessin,31.189915,30.00593,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+489,30 North,Cafe,Giza,Dokki,31.223312,30.021567,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+490,Sizzler,Steakhouse,Giza,Mohandessin,31.190637,30.004102,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+491,Starbucks,Cafe,Giza,Mohandessin,31.215055,30.031872,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+492,El Menoufy,Grill,Giza,Sheikh Zayed,31.203368,30.0022,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+493,Kazouza,Egyptian Street Food,Giza,Sheikh Zayed,31.227764,30.011554,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+494,El Doksh,Seafood,Giza,6th of October,31.216135,30.015833,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+495,Pier 88,Seafood,Giza,Dokki,31.227529,30.016037,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+496,TBS,Bakery,Giza,Haram,31.225392,30.028329,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+497,Koshary El Tahrir,Koshary,Giza,Mohandessin,31.227024,30.010838,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+498,Gaby’s,European,Giza,Haram,31.210702,30.011482,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+499,Zooba,Egyptian Street Food,Giza,Sheikh Zayed,31.210598,30.023999,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+500,Costa Coffee,Cafe,Giza,Mohandessin,31.202689,30.013762,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+501,Hawawshi El Refaay,Grill,Giza,Dokki,31.225457,29.99891,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+502,Butcher's Burger,Burgers,Giza,Sheikh Zayed,31.218839,30.005988,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+503,Sizzler,Steakhouse,Giza,6th of October,31.224688,30.024664,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+504,Buffalo Burger,Burgers,Giza,Dokki,31.189664,30.002234,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+505,Koshary El Tahrir,Koshary,Giza,Haram,31.207036,30.029716,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+506,Costa Coffee,Cafe,Giza,Haram,31.191819,30.002343,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+507,Paul,Bakery,Giza,6th of October,31.220965,30.028061,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+508,Tamara,Lebanese,Giza,Dokki,31.212327,30.017214,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+509,Sizzler,Steakhouse,Giza,Sheikh Zayed,31.204268,30.026353,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+510,Indira,Asian Cuisine,Giza,Haram,31.216588,30.018876,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+511,Gaby’s,European,Giza,Sheikh Zayed,31.226472,30.016194,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+512,The Smokery,Fine Dining,Giza,Dokki,31.226551,30.024308,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+513,Makani,Grill,Giza,Haram,31.201853,30.028161,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+514,Fish Market,Seafood,Giza,Dokki,31.216529,30.019059,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+515,Costa Coffee,Cafe,Giza,Sheikh Zayed,31.206248,30.026619,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+516,Buffalo Burger,Burgers,Giza,Dokki,31.193148,30.019207,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+517,Seoudi,Casual Dining,Giza,Mohandessin,31.214274,29.997303,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+518,TBS,Bakery,Giza,Sheikh Zayed,31.192575,30.022452,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+519,El Doksh,Seafood,Giza,6th of October,31.207489,29.999802,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+520,Gaby’s,European,Giza,Dokki,31.211693,30.007787,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+521,The Smokery,Fine Dining,Giza,6th of October,31.210711,29.99973,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+522,Mori Sushi,Asian Cuisine,Giza,Dokki,31.228224,30.024677,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+523,Kazouza,Egyptian Street Food,Giza,Mohandessin,31.191629,30.016496,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+524,Mo Bistro,Steakhouse,Giza,Mohandessin,31.216494,30.027096,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+525,Gad,Egyptian Cuisine,Giza,6th of October,31.2236,29.99752,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+526,Hawawshi El Refaay,Grill,Giza,Mohandessin,31.202897,30.008852,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+527,Cilantro,Cafe,Giza,6th of October,31.204691,30.017519,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+528,Mori Sushi,Asian Cuisine,Giza,Sheikh Zayed,31.190926,29.993506,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+529,Lucille’s,American Diner,Giza,Dokki,31.217508,30.000376,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+530,Crave,International,Giza,Dokki,31.195915,30.02742,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+531,The Lemon Tree,Mediterranean,Giza,6th of October,31.215022,30.011627,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+532,TBS,Bakery,Giza,6th of October,31.220062,30.001477,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+533,Maison de Curry,Indian,Giza,Haram,31.205176,30.00922,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+534,Maison Thomas,Italian,Giza,6th of October,31.213551,30.005086,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+535,Paul,Bakery,Giza,Sheikh Zayed,31.226431,29.999299,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+536,Paul,Bakery,Giza,6th of October,31.222104,30.006502,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+537,Gad,Egyptian Cuisine,Giza,6th of October,31.215607,29.993867,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+538,Maison Thomas,Italian,Giza,Dokki,31.202795,30.003936,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+539,Maison Thomas,Italian,Giza,Dokki,31.202084,30.005255,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+540,Tamara,Lebanese,Giza,Sheikh Zayed,31.19769,29.995676,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+541,Crave,International,Giza,Haram,31.21111,30.016772,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+542,Arabiata,Egyptian Cuisine,Giza,Haram,31.204476,30.010526,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+543,Arabiata,Egyptian Cuisine,Giza,Haram,31.226871,30.011223,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+544,Maison de Curry,Indian,Giza,Haram,31.195281,30.007676,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+545,Koshary Hend,Koshary,Giza,6th of October,31.201507,30.028847,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+546,Starbucks,Cafe,Giza,6th of October,31.22184,30.026761,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+547,TBS,Bakery,Giza,6th of October,31.203096,30.015187,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+548,Wel3a,Grill,Giza,Mohandessin,31.214959,30.019554,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+549,Wel3a,Grill,Giza,Haram,31.20124,30.032713,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+550,Costa Coffee,Cafe,Giza,Dokki,31.195702,30.013547,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+551,Maison Thomas,Italian,Giza,Mohandessin,31.20374,30.028099,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+552,Makani,Grill,Giza,Haram,31.19279,29.993216,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+553,Gaby’s,European,Giza,6th of October,31.196059,30.017771,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+554,Crave,International,Giza,Sheikh Zayed,31.201802,30.030252,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+555,Gad,Egyptian Cuisine,Giza,Haram,31.200328,30.025184,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+556,Pier 88,Seafood,Giza,6th of October,31.220733,29.996568,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+557,Qahwa,Cafe,Giza,Haram,31.226453,29.998265,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+558,Cilantro,Cafe,Giza,Mohandessin,31.191181,30.003082,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+559,Fuddruckers,Burgers,Giza,Mohandessin,31.199122,30.008619,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+560,Gad,Egyptian Cuisine,Giza,Sheikh Zayed,31.195258,30.023284,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+561,Seoudi,Casual Dining,Giza,Haram,31.217954,30.032071,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+562,Koshary Hend,Koshary,Giza,Sheikh Zayed,31.190806,30.013467,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+563,Abou Haidar,Sandwiches,Giza,Sheikh Zayed,31.202551,30.022803,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+564,Beano's,Cafe,Giza,Mohandessin,31.221767,30.013248,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+565,Butcher's Burger,Burgers,Giza,Haram,31.206092,30.008051,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+566,Fish Market,Seafood,Giza,Mohandessin,31.226031,30.007613,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+567,Wel3a,Grill,Giza,Dokki,31.213158,30.006613,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+568,Caracas,Lebanese,Giza,6th of October,31.189284,30.014482,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+569,Zooba,Egyptian Street Food,Giza,Mohandessin,31.226453,30.029407,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+570,Maison Thomas,Italian,Giza,Dokki,31.195365,30.002556,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+571,Zooba,Egyptian Street Food,Giza,Mohandessin,31.195811,30.012898,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+572,Crave,International,Giza,6th of October,31.206138,30.014513,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+573,Seoudi,Casual Dining,Giza,Haram,31.214011,29.998097,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+574,Fish Market,Seafood,Giza,Mohandessin,31.228156,30.004371,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+575,Fish Market,Seafood,Giza,Haram,31.202107,30.027748,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+576,Starbucks,Cafe,Giza,Mohandessin,31.216019,30.0072,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+577,Bazooka,Burgers,Giza,Haram,31.208761,30.015101,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+578,Koshary Hend,Koshary,Giza,Haram,31.215088,30.012383,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+579,Beano's,Cafe,Giza,Mohandessin,31.20383,30.004193,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+580,Tamara,Lebanese,Giza,Dokki,31.200065,30.00977,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+581,Koshary Hend,Koshary,Giza,6th of October,31.228624,30.016861,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+582,Kazouza,Egyptian Street Food,Giza,Sheikh Zayed,31.189234,30.033065,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+583,Pier 88,Seafood,Giza,Haram,31.210713,30.020908,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+584,Pier 88,Seafood,Giza,6th of October,31.210304,30.026297,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+585,Cilantro,Cafe,Giza,Sheikh Zayed,31.227591,30.018383,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+586,Gad,Egyptian Cuisine,Giza,Mohandessin,31.226083,30.017081,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+587,Kazouza,Egyptian Street Food,Giza,Dokki,31.221255,30.001358,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+588,Arabiata,Egyptian Cuisine,Giza,Dokki,31.203333,30.018494,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+589,Peking,Asian Cuisine,Giza,Haram,31.218457,29.993632,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+590,Zooba,Egyptian Street Food,Giza,Sheikh Zayed,31.194385,30.013106,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+591,Sizzler,Steakhouse,Giza,6th of October,31.20126,29.997573,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+592,Bazooka,Burgers,Giza,Haram,31.192905,30.029965,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+593,TBS,Bakery,Giza,Mohandessin,31.218229,30.021866,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+594,Wel3a,Grill,Giza,6th of October,31.212438,30.032115,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+595,Costa Coffee,Cafe,Giza,Mohandessin,31.225561,30.018401,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+596,TBS,Bakery,Giza,6th of October,31.198816,30.015569,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+597,Paul,Bakery,Giza,Haram,31.227532,30.03307,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+598,Le Pacha 1901,Fine Dining,Giza,Dokki,31.226228,30.013285,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+599,The Smokery,Fine Dining,Giza,Haram,31.190856,30.005392,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+600,Qahwa,Cafe,Giza,Sheikh Zayed,31.201297,30.014367,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+601,Chicken Fil-A,Fried Chicken,Giza,Dokki,31.204125,30.026401,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+602,Makani,Grill,Giza,Mohandessin,31.222106,30.015956,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+603,Maison Thomas,Italian,Giza,6th of October,31.208403,30.029716,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+604,Le Pacha 1901,Fine Dining,Giza,6th of October,31.19127,29.996041,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+605,Sizzler,Steakhouse,Giza,Dokki,31.219174,29.998803,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+606,Le Pacha 1901,Fine Dining,Giza,Haram,31.189227,30.019854,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+607,Pier 88,Seafood,Giza,6th of October,31.191428,30.017318,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+608,Hawawshi El Refaay,Grill,Giza,6th of October,31.189402,30.020546,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+609,Crave,International,Giza,Sheikh Zayed,31.19548,30.023701,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+610,Fuddruckers,Burgers,Giza,6th of October,31.200177,30.031704,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+611,Koshary Hend,Koshary,Giza,Dokki,31.217653,30.022743,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+612,The Lemon Tree,Mediterranean,Hurghada,Sahl Hasheesh,33.793687,27.251303,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+613,Qahwa,Cafe,Hurghada,Sheraton Road,33.82976,27.270447,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+614,Caracas,Lebanese,Hurghada,Sahl Hasheesh,33.831129,27.250859,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+615,Caracas,Lebanese,Hurghada,Makadi Bay,33.82264,27.274199,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+616,Qahwa,Cafe,Hurghada,Sheraton Road,33.796179,27.243494,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+617,Hawawshi El Refaay,Grill,Hurghada,Makadi Bay,33.80088,27.250658,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+618,Maison de Curry,Indian,Hurghada,Dahar,33.792028,27.257671,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+619,The Smokery,Fine Dining,Hurghada,Dahar,33.817085,27.264051,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+620,Spectra,Casual Dining,Hurghada,Sahl Hasheesh,33.80077,27.256946,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+621,Starbucks,Cafe,Hurghada,El Gouna,33.819985,27.255763,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+622,Seoudi,Casual Dining,Hurghada,El Gouna,33.817182,27.252443,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+623,Makani,Grill,Hurghada,Makadi Bay,33.818437,27.256095,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+624,Tamara,Lebanese,Hurghada,Sheraton Road,33.811541,27.238232,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+625,Tamara,Lebanese,Hurghada,Makadi Bay,33.820295,27.277236,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+626,Gad,Egyptian Cuisine,Hurghada,El Gouna,33.814236,27.263417,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+627,Mori Sushi,Asian Cuisine,Hurghada,Dahar,33.812841,27.271335,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+628,Beano's,Cafe,Hurghada,Makadi Bay,33.794379,27.248552,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+629,Beano's,Cafe,Hurghada,Sahl Hasheesh,33.826397,27.254931,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+630,Fuddruckers,Burgers,Hurghada,Makadi Bay,33.82725,27.258552,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+631,Makani,Grill,Hurghada,El Gouna,33.791989,27.270365,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+632,Seoudi,Casual Dining,Hurghada,Dahar,33.815551,27.254341,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+633,Buffalo Burger,Burgers,Hurghada,Sheraton Road,33.805851,27.27416,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+634,Spectra,Casual Dining,Hurghada,Dahar,33.818819,27.256709,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+635,Tamara,Lebanese,Hurghada,Sahl Hasheesh,33.81423,27.273997,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+636,Crave,International,Hurghada,Sahl Hasheesh,33.808759,27.271949,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+637,Beano's,Cafe,Hurghada,Sheraton Road,33.814191,27.266667,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+638,Indira,Asian Cuisine,Hurghada,Dahar,33.814844,27.241817,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+639,Koshary Hend,Koshary,Hurghada,Dahar,33.79288,27.243055,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+640,Seoudi,Casual Dining,Hurghada,Makadi Bay,33.806317,27.251149,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+641,Mori Sushi,Asian Cuisine,Hurghada,Sahl Hasheesh,33.813031,27.27005,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+642,Kazouza,Egyptian Street Food,Hurghada,Sahl Hasheesh,33.811991,27.251447,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+643,Paul,Bakery,Hurghada,Sahl Hasheesh,33.806743,27.265262,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+644,Fish Market,Seafood,Hurghada,El Gouna,33.820713,27.269782,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+645,Chicken Fil-A,Fried Chicken,Hurghada,Makadi Bay,33.798841,27.25947,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+646,Peking,Asian Cuisine,Hurghada,Sheraton Road,33.799681,27.252896,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+647,Chicken Fil-A,Fried Chicken,Hurghada,Dahar,33.795096,27.266336,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+648,Zooba,Egyptian Street Food,Hurghada,Makadi Bay,33.824217,27.242572,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+649,Gringo's,Mexican,Hurghada,Sahl Hasheesh,33.827767,27.263235,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+650,El Menoufy,Grill,Hurghada,El Gouna,33.82974,27.269685,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+651,Tabla Luna,Latin American,Hurghada,El Gouna,33.800247,27.257189,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+652,Peking,Asian Cuisine,Hurghada,Dahar,33.816234,27.26112,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+653,Indira,Asian Cuisine,Hurghada,Sheraton Road,33.808039,27.257515,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+654,30 North,Cafe,Hurghada,Sahl Hasheesh,33.818974,27.239426,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+655,Mori Sushi,Asian Cuisine,Hurghada,Dahar,33.807406,27.271391,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+656,Shawarma El Reem,Shawarma,Hurghada,Sahl Hasheesh,33.811199,27.241065,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+657,Abou Haidar,Sandwiches,Hurghada,El Gouna,33.804834,27.266509,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+658,Butcher's Burger,Burgers,Hurghada,Sahl Hasheesh,33.806392,27.261601,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+659,30 North,Cafe,Hurghada,Makadi Bay,33.813503,27.253307,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+660,The Smokery,Fine Dining,Hurghada,Dahar,33.806454,27.239134,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+661,Gaby’s,European,Hurghada,Sahl Hasheesh,33.813394,27.263733,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+662,El Menoufy,Grill,Hurghada,Dahar,33.810494,27.25237,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+663,Tabla Luna,Latin American,Hurghada,Makadi Bay,33.792312,27.252405,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+664,Butcher's Burger,Burgers,Hurghada,Makadi Bay,33.813568,27.248995,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+665,Qahwa,Cafe,Hurghada,Sahl Hasheesh,33.818533,27.275311,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+666,Makani,Grill,Hurghada,Makadi Bay,33.791889,27.238657,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+667,Koshary El Tahrir,Koshary,Hurghada,Sheraton Road,33.820694,27.255987,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+668,Mo Bistro,Steakhouse,Hurghada,Sheraton Road,33.806169,27.254174,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+669,30 North,Cafe,Hurghada,Dahar,33.799683,27.26821,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+670,Koshary Hend,Koshary,Hurghada,Dahar,33.822548,27.267879,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+671,Koshary Hend,Koshary,Hurghada,Sheraton Road,33.803359,27.241025,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+672,Makani,Grill,Hurghada,Sahl Hasheesh,33.802631,27.271245,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+673,Seoudi,Casual Dining,Hurghada,Sheraton Road,33.814262,27.241385,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+674,Gaby’s,European,Hurghada,Sheraton Road,33.82704,27.258346,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+675,Kazouza,Egyptian Street Food,Hurghada,El Gouna,33.814716,27.239519,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+676,Shawarma El Reem,Shawarma,Hurghada,Sheraton Road,33.812805,27.258887,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+677,Maison de Curry,Indian,Hurghada,Sheraton Road,33.794901,27.241092,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+678,Shawarma El Reem,Shawarma,Hurghada,Sheraton Road,33.823872,27.245762,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+679,El Doksh,Seafood,Hurghada,Dahar,33.825538,27.251354,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+680,Tamara,Lebanese,Hurghada,Dahar,33.81495,27.265206,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+681,The Lemon Tree,Mediterranean,Hurghada,El Gouna,33.814775,27.273102,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+682,Hawawshi El Refaay,Grill,Hurghada,Sahl Hasheesh,33.799165,27.249705,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+683,Spectra,Casual Dining,Hurghada,El Gouna,33.819499,27.277374,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+684,Seoudi,Casual Dining,Hurghada,Sahl Hasheesh,33.80984,27.241434,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+685,Koshary El Tahrir,Koshary,Hurghada,El Gouna,33.800561,27.26634,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+686,Mo Bistro,Steakhouse,Hurghada,El Gouna,33.825944,27.271596,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+687,Gringo's,Mexican,Hurghada,El Gouna,33.812484,27.268635,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+688,Cilantro,Cafe,Hurghada,Dahar,33.809147,27.24916,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+689,Buffalo Burger,Burgers,Hurghada,Dahar,33.826482,27.275574,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+690,El Dahan,Egyptian Cuisine,Hurghada,Makadi Bay,33.795315,27.264291,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+691,Spectra,Casual Dining,Hurghada,Makadi Bay,33.809212,27.256482,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+692,Maison Thomas,Italian,Hurghada,Sheraton Road,33.822063,27.243727,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+693,Spectra,Casual Dining,Hurghada,Sahl Hasheesh,33.810745,27.241384,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+694,Koshary El Tahrir,Koshary,Hurghada,Sheraton Road,33.80568,27.250985,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+695,The Smokery,Fine Dining,Hurghada,Dahar,33.825555,27.258676,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+696,Kazouza,Egyptian Street Food,Hurghada,Sahl Hasheesh,33.821893,27.277412,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+697,Crave,International,Hurghada,Makadi Bay,33.805501,27.272843,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+698,Gringo's,Mexican,Hurghada,Makadi Bay,33.797412,27.243556,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+699,Buffalo Burger,Burgers,Hurghada,Sheraton Road,33.830197,27.261473,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+700,Tamara,Lebanese,Hurghada,Dahar,33.806727,27.249158,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+701,Indira,Asian Cuisine,Hurghada,Sahl Hasheesh,33.820177,27.254698,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+702,The Lemon Tree,Mediterranean,Hurghada,Makadi Bay,33.819111,27.251233,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+703,El Doksh,Seafood,Hurghada,Sahl Hasheesh,33.825447,27.255736,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+704,Seoudi,Casual Dining,Hurghada,Dahar,33.827028,27.251343,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+705,Mori Sushi,Asian Cuisine,Hurghada,Sahl Hasheesh,33.791617,27.247285,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+706,The Smokery,Fine Dining,Hurghada,Dahar,33.806608,27.264644,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+707,Caracas,Lebanese,Hurghada,El Gouna,33.81597,27.272984,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+708,Qahwa,Cafe,Hurghada,Dahar,33.795123,27.271888,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+709,Costa Coffee,Cafe,Hurghada,El Gouna,33.823432,27.23968,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+710,Sizzler,Steakhouse,Hurghada,Sahl Hasheesh,33.803105,27.241378,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+711,El Dahan,Egyptian Cuisine,Hurghada,Dahar,33.808325,27.244279,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+712,Buffalo Burger,Burgers,Hurghada,Sheraton Road,33.809839,27.255897,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+713,30 North,Cafe,Hurghada,Sahl Hasheesh,33.828891,27.257162,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+714,Sizzler,Steakhouse,Hurghada,Sheraton Road,33.825722,27.26718,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+715,Bazooka,Burgers,Hurghada,Dahar,33.800618,27.252205,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+716,Fish Market,Seafood,Hurghada,Sahl Hasheesh,33.805397,27.24727,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+717,Arabiata,Egyptian Cuisine,Hurghada,Sheraton Road,33.793148,27.263136,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+718,Gringo's,Mexican,Hurghada,Makadi Bay,33.805346,27.248902,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+719,Starbucks,Cafe,Hurghada,Sahl Hasheesh,33.801991,27.270751,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+720,The Smokery,Fine Dining,Hurghada,Sheraton Road,33.826482,27.249489,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+721,Fish Market,Seafood,Hurghada,El Gouna,33.799858,27.276544,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+722,Koshary Hend,Koshary,Hurghada,Dahar,33.796788,27.260249,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+723,Koshary Hend,Koshary,Hurghada,El Gouna,33.830099,27.243651,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+724,Mo Bistro,Steakhouse,Hurghada,Sahl Hasheesh,33.806859,27.265378,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+725,Maison de Curry,Indian,Hurghada,Sahl Hasheesh,33.817551,27.266928,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+726,Pier 88,Seafood,Hurghada,Dahar,33.810622,27.254245,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+727,The Lemon Tree,Mediterranean,Hurghada,Sahl Hasheesh,33.829144,27.255853,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+728,Bazooka,Burgers,Hurghada,Sahl Hasheesh,33.796257,27.265739,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+729,Beano's,Cafe,Hurghada,El Gouna,33.830292,27.276835,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+730,Sizzler,Steakhouse,Hurghada,Sahl Hasheesh,33.795795,27.241801,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+731,Peking,Asian Cuisine,Hurghada,El Gouna,33.792698,27.255069,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+732,Gringo's,Mexican,Hurghada,Dahar,33.801154,27.24095,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+733,Costa Coffee,Cafe,Hurghada,Makadi Bay,33.804825,27.252796,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+734,Pier 88,Seafood,Hurghada,El Gouna,33.79849,27.270574,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+735,30 North,Cafe,Hurghada,Sheraton Road,33.791633,27.275835,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+736,Beano's,Cafe,Hurghada,Makadi Bay,33.82221,27.269178,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+737,Gad,Egyptian Cuisine,Hurghada,Sahl Hasheesh,33.826209,27.262615,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+738,Indira,Asian Cuisine,Hurghada,Makadi Bay,33.817881,27.262722,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+739,Shawarma El Reem,Shawarma,Hurghada,Makadi Bay,33.801241,27.273683,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+740,Mo Bistro,Steakhouse,Hurghada,El Gouna,33.809462,27.268671,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+741,Buffalo Burger,Burgers,Hurghada,Sheraton Road,33.809546,27.240095,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+742,Koshary El Tahrir,Koshary,Hurghada,Sheraton Road,33.801321,27.25975,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+743,Peking,Asian Cuisine,Hurghada,Sheraton Road,33.805435,27.256506,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+744,El Menoufy,Grill,Hurghada,Makadi Bay,33.824449,27.266241,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+745,Caracas,Lebanese,Hurghada,Dahar,33.82815,27.255594,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+746,Mo Bistro,Steakhouse,Hurghada,Makadi Bay,33.797745,27.239397,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+747,Beano's,Cafe,Hurghada,Dahar,33.824634,27.264986,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+748,Fuddruckers,Burgers,Hurghada,El Gouna,33.808351,27.27085,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+749,Lucille’s,American Diner,Hurghada,Sheraton Road,33.826578,27.254683,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+750,Makani,Grill,Hurghada,Sahl Hasheesh,33.795561,27.269591,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+751,Hawawshi El Refaay,Grill,Hurghada,El Gouna,33.829637,27.243796,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+752,The Lemon Tree,Mediterranean,Hurghada,Sahl Hasheesh,33.802332,27.269449,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+753,Sizzler,Steakhouse,Hurghada,El Gouna,33.804606,27.256356,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+754,Wel3a,Grill,Hurghada,El Gouna,33.825048,27.27786,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+755,Starbucks,Cafe,Hurghada,Makadi Bay,33.823587,27.254955,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+756,Cilantro,Cafe,Hurghada,Dahar,33.806231,27.257153,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Cilantro.jpg,59,165
+757,Lucille’s,American Diner,Hurghada,Sahl Hasheesh,33.796922,27.254108,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+758,The Lemon Tree,Mediterranean,Hurghada,El Gouna,33.811898,27.243794,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+759,Abou Haidar,Sandwiches,Hurghada,Sahl Hasheesh,33.801832,27.253356,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+760,Crave,International,Hurghada,Sheraton Road,33.811495,27.261087,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+761,TBS,Bakery,Hurghada,El Gouna,33.815903,27.247442,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+762,The Lemon Tree,Mediterranean,Hurghada,Dahar,33.796181,27.243677,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+763,Maison de Curry,Indian,Hurghada,Dahar,33.797148,27.274566,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+764,Spectra,Casual Dining,Hurghada,Dahar,33.818118,27.253359,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+765,Gringo's,Mexican,Hurghada,Sheraton Road,33.813772,27.254158,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+766,The Smokery,Fine Dining,Hurghada,Sahl Hasheesh,33.823333,27.249666,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+767,Koshary El Tahrir,Koshary,Hurghada,El Gouna,33.820695,27.255194,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+768,Starbucks,Cafe,Hurghada,El Gouna,33.809455,27.272088,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+769,The Lemon Tree,Mediterranean,Hurghada,Dahar,33.810354,27.272853,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+770,Makani,Grill,Hurghada,El Gouna,33.820562,27.267071,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+771,Wel3a,Grill,Hurghada,Dahar,33.802951,27.260976,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+772,Qahwa,Cafe,Hurghada,El Gouna,33.792276,27.240373,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+773,Beano's,Cafe,Hurghada,Sahl Hasheesh,33.8258,27.252595,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+774,Gaby’s,European,Hurghada,Dahar,33.802724,27.257932,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+775,Caracas,Lebanese,Hurghada,Dahar,33.799286,27.259662,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+776,Tamara,Lebanese,Hurghada,Dahar,33.820488,27.254534,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+777,Caracas,Lebanese,Hurghada,El Gouna,33.795768,27.262682,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+778,Tamara,Lebanese,Hurghada,Sheraton Road,33.800878,27.276645,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+779,Pier 88,Seafood,Hurghada,Sahl Hasheesh,33.809606,27.255122,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+780,Lucille’s,American Diner,Hurghada,Makadi Bay,33.815138,27.257546,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+781,Butcher's Burger,Burgers,Hurghada,Sahl Hasheesh,33.823052,27.239944,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+782,The Smokery,Fine Dining,Hurghada,Makadi Bay,33.807414,27.271296,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+783,Kazouza,Egyptian Street Food,Hurghada,Makadi Bay,33.799526,27.268987,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+784,Kazouza,Egyptian Street Food,Hurghada,Dahar,33.792616,27.244356,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+785,Pier 88,Seafood,Hurghada,Dahar,33.806192,27.238693,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+786,Shawarma El Reem,Shawarma,Hurghada,El Gouna,33.805899,27.251248,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+787,Peking,Asian Cuisine,Hurghada,El Gouna,33.794182,27.263897,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+788,Abou Haidar,Sandwiches,Hurghada,Dahar,33.800999,27.255553,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+789,Le Pacha 1901,Fine Dining,Hurghada,Sheraton Road,33.802268,27.243857,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+790,Sizzler,Steakhouse,Hurghada,Dahar,33.80972,27.248004,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+791,Fish Market,Seafood,Hurghada,El Gouna,33.808093,27.256203,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+792,Koshary El Tahrir,Koshary,Hurghada,Sahl Hasheesh,33.803059,27.248072,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+793,Caracas,Lebanese,Hurghada,Makadi Bay,33.797339,27.255282,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+794,Butcher's Burger,Burgers,Hurghada,Makadi Bay,33.824853,27.260307,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+795,Abou Haidar,Sandwiches,Hurghada,El Gouna,33.814798,27.261863,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+796,El-Kababgy,Egyptian Cuisine,Luxor,East Bank,32.63621055,25.69690392,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El-Kababgy.jpg,20,1780
+797,Wolf,Egyptian Cuisine,Luxor,West Bank,32.62655856,25.71184578,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wolf.jpg,130,1420
+798,Magdy,Seafood,Matrouh,Omar El-Mokhtar Street,27.24040137,31.3531899,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Magdy.jpg,20,180
+799,Coco El-Arabi,Egyptian Cuisine,Matrouh,El-Tahrir Street,27.24347296,31.35491582,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Coco El-Arabi.jpg,10,1000
+800,Orkeed,Egyptian Cuisine,Minya,Kornish Al Nile,30.75317223,28.10728669,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Orkeed.jpg,23,799
+801,Freekeh,Fast Food,Minya,Qism Minya,30.75429017,28.10190378,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Freekeh.jpg,40,800
+802,Dolphin,Seafood,Qena,Nady El Bahr Street,32.70677542,26.1539971,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Dolphin.jpg,20,480
+803,Sicilia,Egyptian Cuisine,Qena,Jul 26 Street,32.70750541,26.15752921,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sicilia.jpg,45,854
+804,Djoser Oasis,Egyptian Cuisine,Saqqara,Badrshein,31.22341689,29.86426001,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Djoser Oasis.jpg,80,1781
+805,Sakkara,Egyptian Cuisine,Saqqara,Badrshein,31.2142019,29.88987661,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sakkara.png,45,1247
+806,Wel3a,Grill,Sharm El Sheikh,Sharks Bay,34.325296,27.906238,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+807,Maison de Curry,Indian,Sharm El Sheikh,Old Market,34.316359,27.907713,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+808,El Doksh,Seafood,Sharm El Sheikh,Naama Bay,34.328671,27.918626,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+809,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Old Market,34.336133,27.899199,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+810,Paul,Bakery,Sharm El Sheikh,Naama Bay,34.344286,27.902268,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+811,Butcher's Burger,Burgers,Sharm El Sheikh,Hadaba,34.34326,27.897028,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+812,Gad,Egyptian Cuisine,Sharm El Sheikh,Old Market,34.329189,27.923652,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+813,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Old Market,34.330483,27.905883,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+814,Starbucks,Cafe,Sharm El Sheikh,Sharks Bay,34.343841,27.925198,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+815,Crave,International,Sharm El Sheikh,Naama Bay,34.328633,27.904918,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+816,Paul,Bakery,Sharm El Sheikh,Naama Bay,34.339102,27.918021,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+817,Makani,Grill,Sharm El Sheikh,Sharks Bay,34.338991,27.925366,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+818,Makani,Grill,Sharm El Sheikh,Naama Bay,34.318691,27.919441,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+819,Wel3a,Grill,Sharm El Sheikh,Nabq,34.313996,27.927671,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+820,Butcher's Burger,Burgers,Sharm El Sheikh,Old Market,34.324661,27.898011,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+821,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Sharks Bay,34.319493,27.909844,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+822,The Smokery,Fine Dining,Sharm El Sheikh,Hadaba,34.328068,27.926065,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+823,TBS,Bakery,Sharm El Sheikh,Naama Bay,34.317509,27.931133,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+824,Fish Market,Seafood,Sharm El Sheikh,Naama Bay,34.334778,27.917209,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+825,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Old Market,34.348439,27.898256,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+826,Gaby’s,European,Sharm El Sheikh,Sharks Bay,34.347999,27.909064,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+827,Tabla Luna,Latin American,Sharm El Sheikh,Hadaba,34.339934,27.919394,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+828,Kazouza,Egyptian Street Food,Sharm El Sheikh,Old Market,34.330025,27.930114,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+829,Lucille’s,American Diner,Sharm El Sheikh,Old Market,34.322,27.921611,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+830,Koshary El Tahrir,Koshary,Sharm El Sheikh,Sharks Bay,34.319128,27.914563,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+831,Maison de Curry,Indian,Sharm El Sheikh,Hadaba,34.333201,27.927488,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+832,Gad,Egyptian Cuisine,Sharm El Sheikh,Hadaba,34.348633,27.927623,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+833,Zooba,Egyptian Street Food,Sharm El Sheikh,Old Market,34.326964,27.925867,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Zooba.jpg,26,460
+834,Seoudi,Casual Dining,Sharm El Sheikh,Naama Bay,34.322909,27.929047,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+835,TBS,Bakery,Sharm El Sheikh,Nabq,34.321366,27.917197,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+836,Costa Coffee,Cafe,Sharm El Sheikh,Old Market,34.312222,27.927721,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+837,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Naama Bay,34.321212,27.918182,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+838,Sizzler,Steakhouse,Sharm El Sheikh,Sharks Bay,34.330303,27.901342,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+839,Sizzler,Steakhouse,Sharm El Sheikh,Sharks Bay,34.34874,27.908946,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+840,Peking,Asian Cuisine,Sharm El Sheikh,Sharks Bay,34.343414,27.908293,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+841,The Smokery,Fine Dining,Sharm El Sheikh,Old Market,34.320688,27.931729,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+842,Fuddruckers,Burgers,Sharm El Sheikh,Sharks Bay,34.321793,27.926879,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+843,Pier 88,Seafood,Sharm El Sheikh,Naama Bay,34.338802,27.933069,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+844,Gad,Egyptian Cuisine,Sharm El Sheikh,Hadaba,34.348144,27.915978,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+845,Makani,Grill,Sharm El Sheikh,Naama Bay,34.33336,27.897376,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+846,Bazooka,Burgers,Sharm El Sheikh,Naama Bay,34.329163,27.920785,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+847,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Old Market,34.341902,27.927231,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+848,Paul,Bakery,Sharm El Sheikh,Old Market,34.332934,27.906415,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+849,Le Pacha 1901,Fine Dining,Sharm El Sheikh,Naama Bay,34.338722,27.910713,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Le Pacha 1901.jpg,17,262
+850,Makani,Grill,Sharm El Sheikh,Hadaba,34.321652,27.922145,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+851,Crave,International,Sharm El Sheikh,Hadaba,34.334682,27.904928,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+852,Buffalo Burger,Burgers,Sharm El Sheikh,Old Market,34.317365,27.914597,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+853,30 North,Cafe,Sharm El Sheikh,Naama Bay,34.329173,27.905714,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+854,Gad,Egyptian Cuisine,Sharm El Sheikh,Old Market,34.343176,27.930547,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+855,30 North,Cafe,Sharm El Sheikh,Hadaba,34.332344,27.92381,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+856,Koshary Hend,Koshary,Sharm El Sheikh,Naama Bay,34.316734,27.902554,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+857,30 North,Cafe,Sharm El Sheikh,Old Market,34.324084,27.922325,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+858,Buffalo Burger,Burgers,Sharm El Sheikh,Naama Bay,34.329158,27.916795,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+859,Fish Market,Seafood,Sharm El Sheikh,Naama Bay,34.3354,27.920414,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+860,Gringo's,Mexican,Sharm El Sheikh,Nabq,34.313444,27.923044,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+861,Maison de Curry,Indian,Sharm El Sheikh,Old Market,34.325297,27.916679,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+862,Gringo's,Mexican,Sharm El Sheikh,Naama Bay,34.333616,27.905797,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+863,The Smokery,Fine Dining,Sharm El Sheikh,Hadaba,34.328073,27.933881,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+864,Crave,International,Sharm El Sheikh,Sharks Bay,34.329201,27.914674,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+865,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Sharks Bay,34.327246,27.911654,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+866,Butcher's Burger,Burgers,Sharm El Sheikh,Nabq,34.325229,27.906845,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+867,Lucille’s,American Diner,Sharm El Sheikh,Nabq,34.325404,27.922964,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+868,Qahwa,Cafe,Sharm El Sheikh,Hadaba,34.340125,27.904288,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+869,Abou Haidar,Sandwiches,Sharm El Sheikh,Sharks Bay,34.328329,27.896538,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+870,El Doksh,Seafood,Sharm El Sheikh,Sharks Bay,34.311372,27.900589,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+871,Fish Market,Seafood,Sharm El Sheikh,Hadaba,34.346008,27.897166,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+872,Buffalo Burger,Burgers,Sharm El Sheikh,Nabq,34.315317,27.915244,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+873,Maison Thomas,Italian,Sharm El Sheikh,Nabq,34.342443,27.899295,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+874,Fish Market,Seafood,Sharm El Sheikh,Sharks Bay,34.32609,27.929206,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+875,Sizzler,Steakhouse,Sharm El Sheikh,Hadaba,34.321635,27.896892,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+876,Maison de Curry,Indian,Sharm El Sheikh,Sharks Bay,34.326095,27.900663,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+877,Fuddruckers,Burgers,Sharm El Sheikh,Old Market,34.323709,27.916542,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+878,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Naama Bay,34.332696,27.913765,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+879,Abou Haidar,Sandwiches,Sharm El Sheikh,Nabq,34.336091,27.93179,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Abou Haidar.jpg,10,330
+880,Indira,Asian Cuisine,Sharm El Sheikh,Nabq,34.337112,27.907443,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+881,Butcher's Burger,Burgers,Sharm El Sheikh,Naama Bay,34.337589,27.933603,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+882,Buffalo Burger,Burgers,Sharm El Sheikh,Hadaba,34.325864,27.925097,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+883,Wel3a,Grill,Sharm El Sheikh,Hadaba,34.332809,27.899238,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Wel3a.jpg,5,340
+884,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Old Market,34.315916,27.914238,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+885,Fuddruckers,Burgers,Sharm El Sheikh,Old Market,34.348675,27.918084,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+886,Lucille’s,American Diner,Sharm El Sheikh,Naama Bay,34.336336,27.912042,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+887,Gad,Egyptian Cuisine,Sharm El Sheikh,Old Market,34.335286,27.925128,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+888,Bazooka,Burgers,Sharm El Sheikh,Sharks Bay,34.341687,27.916407,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+889,El Dahan,Egyptian Cuisine,Sharm El Sheikh,Nabq,34.3312,27.918715,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+890,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Hadaba,34.332578,27.934291,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+891,Butcher's Burger,Burgers,Sharm El Sheikh,Naama Bay,34.349531,27.926556,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+892,TBS,Bakery,Sharm El Sheikh,Hadaba,34.321524,27.916586,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+893,Maison de Curry,Indian,Sharm El Sheikh,Nabq,34.345177,27.906048,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+894,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Naama Bay,34.347134,27.924811,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+895,Buffalo Burger,Burgers,Sharm El Sheikh,Old Market,34.314787,27.909995,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+896,Seoudi,Casual Dining,Sharm El Sheikh,Nabq,34.348537,27.90217,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+897,Makani,Grill,Sharm El Sheikh,Old Market,34.320013,27.927247,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+898,The Lemon Tree,Mediterranean,Sharm El Sheikh,Hadaba,34.322184,27.927044,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+899,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Nabq,34.348874,27.914201,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+900,30 North,Cafe,Sharm El Sheikh,Hadaba,34.342195,27.904137,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+901,Mo Bistro,Steakhouse,Sharm El Sheikh,Sharks Bay,34.341062,27.900419,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+902,Hawawshi El Refaay,Grill,Sharm El Sheikh,Old Market,34.322361,27.900665,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+903,Tabla Luna,Latin American,Sharm El Sheikh,Hadaba,34.33011,27.928921,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+904,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Old Market,34.31249,27.914147,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+905,Koshary El Tahrir,Koshary,Sharm El Sheikh,Old Market,34.323867,27.92012,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+906,Hawawshi El Refaay,Grill,Sharm El Sheikh,Nabq,34.32952,27.933045,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+907,Peking,Asian Cuisine,Sharm El Sheikh,Hadaba,34.32445,27.903889,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+908,Seoudi,Casual Dining,Sharm El Sheikh,Nabq,34.340847,27.925523,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+909,TBS,Bakery,Sharm El Sheikh,Naama Bay,34.325291,27.935641,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/TBS.jpg,40,1310
+910,The Lemon Tree,Mediterranean,Sharm El Sheikh,Old Market,34.349397,27.911098,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Lemon Tree.jpg,280,2780
+911,Mo Bistro,Steakhouse,Sharm El Sheikh,Sharks Bay,34.34224,27.916145,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+912,Hawawshi El Refaay,Grill,Sharm El Sheikh,Old Market,34.333818,27.924001,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+913,El Dahan,Egyptian Cuisine,Sharm El Sheikh,Hadaba,34.329244,27.909107,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+914,Tabla Luna,Latin American,Sharm El Sheikh,Old Market,34.325355,27.927152,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+915,Starbucks,Cafe,Sharm El Sheikh,Naama Bay,34.333274,27.909376,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Starbucks.jpg,20,1100
+916,Fuddruckers,Burgers,Sharm El Sheikh,Sharks Bay,34.34427,27.918694,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
+917,Butcher's Burger,Burgers,Sharm El Sheikh,Nabq,34.349944,27.901561,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+918,Seoudi,Casual Dining,Sharm El Sheikh,Old Market,34.347631,27.92047,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Seoudi.jpg,20,1738
+919,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Old Market,34.335884,27.902115,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+920,The Smokery,Fine Dining,Sharm El Sheikh,Nabq,34.313491,27.924182,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/The Smokery.jpg,310,3350
+921,Koshary Hend,Koshary,Sharm El Sheikh,Naama Bay,34.34499,27.929137,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+922,Sizzler,Steakhouse,Sharm El Sheikh,Hadaba,34.314656,27.925732,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+923,Peking,Asian Cuisine,Sharm El Sheikh,Sharks Bay,34.31629,27.913959,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+924,Bazooka,Burgers,Sharm El Sheikh,Hadaba,34.342398,27.905203,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+925,Mo Bistro,Steakhouse,Sharm El Sheikh,Hadaba,34.339252,27.91801,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+926,Indira,Asian Cuisine,Sharm El Sheikh,Naama Bay,34.329769,27.913544,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+927,Indira,Asian Cuisine,Sharm El Sheikh,Nabq,34.340384,27.924488,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+928,Fish Market,Seafood,Sharm El Sheikh,Sharks Bay,34.318089,27.914952,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+929,Shawarma El Reem,Shawarma,Sharm El Sheikh,Naama Bay,34.350829,27.916521,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+930,Maison de Curry,Indian,Sharm El Sheikh,Hadaba,34.312059,27.899433,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+931,Beano's,Cafe,Sharm El Sheikh,Hadaba,34.330446,27.899426,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+932,Fish Market,Seafood,Sharm El Sheikh,Old Market,34.335348,27.904651,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+933,Mo Bistro,Steakhouse,Sharm El Sheikh,Nabq,34.3307,27.90768,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+934,Koshary Hend,Koshary,Sharm El Sheikh,Nabq,34.341196,27.935769,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+935,Caracas,Lebanese,Sharm El Sheikh,Sharks Bay,34.330686,27.919052,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+936,Mo Bistro,Steakhouse,Sharm El Sheikh,Hadaba,34.311656,27.929272,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+937,Maison de Curry,Indian,Sharm El Sheikh,Sharks Bay,34.319936,27.920686,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison de Curry.jpg,699,1560
+938,Gringo's,Mexican,Sharm El Sheikh,Old Market,34.336839,27.900122,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+939,30 North,Cafe,Sharm El Sheikh,Sharks Bay,34.326837,27.916126,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+940,Qahwa,Cafe,Sharm El Sheikh,Nabq,34.344562,27.931814,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+941,Costa Coffee,Cafe,Sharm El Sheikh,Nabq,34.347192,27.904654,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+942,Lucille’s,American Diner,Sharm El Sheikh,Sharks Bay,34.319836,27.909131,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+943,Pier 88,Seafood,Sharm El Sheikh,Old Market,34.338891,27.927211,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+944,Costa Coffee,Cafe,Sharm El Sheikh,Sharks Bay,34.335385,27.93483,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+945,El Dahan,Egyptian Cuisine,Sharm El Sheikh,Nabq,34.328612,27.927661,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Dahan.jpg,30,1220
+946,Tamara,Lebanese,Sharm El Sheikh,Old Market,34.328699,27.916725,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tamara.jpg,30,1650
+947,30 North,Cafe,Sharm El Sheikh,Old Market,34.333472,27.922269,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+948,Sizzler,Steakhouse,Sharm El Sheikh,Sharks Bay,34.330006,27.905706,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+949,Shawarma El Reem,Shawarma,Sharm El Sheikh,Old Market,34.321594,27.900891,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Shawarma El Reem.jpg,20,615
+950,Caracas,Lebanese,Sharm El Sheikh,Naama Bay,34.320095,27.907374,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+951,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Naama Bay,34.324228,27.900297,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+952,El Doksh,Seafood,Sharm El Sheikh,Nabq,34.323753,27.920411,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Doksh.png,44,645
+953,Indira,Asian Cuisine,Sharm El Sheikh,Old Market,34.313439,27.917793,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+954,Pier 88,Seafood,Sharm El Sheikh,Naama Bay,34.325484,27.931685,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+955,Tabla Luna,Latin American,Sharm El Sheikh,Hadaba,34.326901,27.921549,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+956,Pier 88,Seafood,Sharm El Sheikh,Old Market,34.333164,27.933269,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+957,El Menoufy,Grill,Sharm El Sheikh,Hadaba,34.337823,27.93379,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+958,Fish Market,Seafood,Sharm El Sheikh,Hadaba,34.350148,27.932579,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fish Market.png,15,435
+959,Costa Coffee,Cafe,Sharm El Sheikh,Old Market,34.314239,27.914152,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+960,Tabla Luna,Latin American,Sharm El Sheikh,Hadaba,34.34195,27.921243,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Tabla Luna.jpg,12,485
+961,Butcher's Burger,Burgers,Sharm El Sheikh,Hadaba,34.346603,27.898399,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+962,Peking,Asian Cuisine,Sharm El Sheikh,Naama Bay,34.346804,27.90194,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Peking.jpg,40,556
+963,30 North,Cafe,Sharm El Sheikh,Nabq,34.344178,27.921071,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/30 North.jpg,60,1400
+964,Koshary El Tahrir,Koshary,Sharm El Sheikh,Sharks Bay,34.328704,27.906208,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+965,Crave,International,Sharm El Sheikh,Old Market,34.326064,27.933962,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Crave.jpg,61,1750
+966,Sizzler,Steakhouse,Sharm El Sheikh,Nabq,34.350158,27.921522,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+967,Indira,Asian Cuisine,Sharm El Sheikh,Hadaba,34.339882,27.902928,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+968,Buffalo Burger,Burgers,Sharm El Sheikh,Sharks Bay,34.349347,27.918817,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Buffalo Burger.jpg,45,807
+969,Koshary El Tahrir,Koshary,Sharm El Sheikh,Naama Bay,34.333792,27.930928,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+970,Hawawshi El Refaay,Grill,Sharm El Sheikh,Sharks Bay,34.344131,27.919658,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Hawawshi El Refaay.jpg,60,1400
+971,Maison Thomas,Italian,Sharm El Sheikh,Old Market,34.318621,27.909216,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Maison Thomas.webp,47,740
+972,Koshary Hend,Koshary,Sharm El Sheikh,Naama Bay,34.335891,27.920186,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary Hend.jpg,20,280
+973,Lucille’s,American Diner,Sharm El Sheikh,Naama Bay,34.318695,27.908761,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+974,Bazooka,Burgers,Sharm El Sheikh,Nabq,34.315944,27.917215,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+975,Paul,Bakery,Sharm El Sheikh,Old Market,34.330135,27.93575,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+976,Qahwa,Cafe,Sharm El Sheikh,Old Market,34.336654,27.914061,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+977,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Nabq,34.346331,27.916333,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+978,Mo Bistro,Steakhouse,Sharm El Sheikh,Naama Bay,34.323259,27.916979,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+979,Beano's,Cafe,Sharm El Sheikh,Nabq,34.314816,27.916517,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+980,El Menoufy,Grill,Sharm El Sheikh,Naama Bay,34.332177,27.910116,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+981,Gad,Egyptian Cuisine,Sharm El Sheikh,Naama Bay,34.348369,27.924204,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gad.jpg,11,210
+982,Sizzler,Steakhouse,Sharm El Sheikh,Old Market,34.349572,27.911775,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+983,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Naama Bay,34.324874,27.921626,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+984,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Nabq,34.325207,27.911168,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+985,Gringo's,Mexican,Sharm El Sheikh,Naama Bay,34.337445,27.922712,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gringo's.jpg,33,625
+986,Koshary El Tahrir,Koshary,Sharm El Sheikh,Hadaba,34.338369,27.898236,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Koshary El Tahrir.jpg,10,300
+987,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Sharks Bay,34.345082,27.902333,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+988,Sizzler,Steakhouse,Sharm El Sheikh,Sharks Bay,34.339915,27.928844,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Sizzler.jpg,60,800
+989,Costa Coffee,Cafe,Sharm El Sheikh,Nabq,34.334209,27.929359,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Costa Coffee.jpg,40,220
+990,Qahwa,Cafe,Sharm El Sheikh,Nabq,34.341623,27.927742,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Qahwa.png,72,815
+991,Butcher's Burger,Burgers,Sharm El Sheikh,Naama Bay,34.317891,27.93211,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+992,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Old Market,34.320158,27.928698,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+993,Butcher's Burger,Burgers,Sharm El Sheikh,Old Market,34.328042,27.928502,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+994,El Menoufy,Grill,Sharm El Sheikh,Hadaba,34.314894,27.919829,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/El Menoufy.jpg,25,5589
+995,Lucille’s,American Diner,Sharm El Sheikh,Naama Bay,34.32736,27.919328,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+996,Indira,Asian Cuisine,Sharm El Sheikh,Hadaba,34.346422,27.906607,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Indira.jpg,115,3575
+997,Beano's,Cafe,Sharm El Sheikh,Old Market,34.313536,27.920561,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Beano's.jpg,80,630
+998,Mo Bistro,Steakhouse,Sharm El Sheikh,Nabq,34.325196,27.909512,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mo Bistro.jpg,45,1550
+999,Makani,Grill,Sharm El Sheikh,Sharks Bay,34.31612,27.923648,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+1000,Lucille’s,American Diner,Sharm El Sheikh,Hadaba,34.319625,27.907188,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Lucille’s.jpg,45,832
+1001,Paul,Bakery,Sharm El Sheikh,Naama Bay,34.321946,27.917541,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Paul.jpg,39,1099
+1002,Bazooka,Burgers,Sharm El Sheikh,Hadaba,34.344916,27.907607,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Bazooka.jpg,30,1020
+1003,Makani,Grill,Sharm El Sheikh,Nabq,34.329407,27.934191,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+1004,Butcher's Burger,Burgers,Sharm El Sheikh,Hadaba,34.311187,27.901587,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+1005,Makani,Grill,Sharm El Sheikh,Old Market,34.319408,27.897502,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+1006,Gaby’s,European,Sharm El Sheikh,Naama Bay,34.339384,27.934857,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Gaby’s.jpg,45,1083
+1007,Kazouza,Egyptian Street Food,Sharm El Sheikh,Naama Bay,34.31748,27.899443,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Kazouza.jpg,17,280
+1008,Caracas,Lebanese,Sharm El Sheikh,Sharks Bay,34.346831,27.927986,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Caracas.jpg,62,550
+1009,Spectra,Casual Dining,Sharm El Sheikh,Old Market,34.323958,27.911223,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Spectra.jpg,80,1990
+1010,Pier 88,Seafood,Sharm El Sheikh,Nabq,34.338132,27.922488,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Pier 88.jpg,40,1000
+1011,Mori Sushi,Asian Cuisine,Sharm El Sheikh,Old Market,34.318515,27.914547,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Mori Sushi.jpg,42,1725
+1012,Butcher's Burger,Burgers,Sharm El Sheikh,Nabq,34.31305,27.897369,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Butcher's Burger.jpg,40,450
+1013,Makani,Grill,Sharm El Sheikh,Old Market,34.326439,27.927666,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Makani.png,15,320
+1014,Chicken Fil-A,Fried Chicken,Sharm El Sheikh,Naama Bay,34.338947,27.897057,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Chicken Fil-A.jpg,15,177
+1015,Arabiata,Egyptian Cuisine,Sharm El Sheikh,Nabq,34.314092,27.927559,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Arabiata.jpg,8,178
+1016,Fuddruckers,Burgers,Sharm El Sheikh,Naama Bay,34.314957,27.909497,/content/drive/MyDrive/Smart Egypt Explorer/Restaurant_Images/Fuddruckers.jpg,30,1020
